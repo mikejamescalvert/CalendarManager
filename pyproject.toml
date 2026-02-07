@@ -1,0 +1,33 @@
+[project]
+name = "calendar-aggregator"
+version = "0.1.0"
+description = "Aggregate calendar events from multiple M365 tenants, Google Calendar, and ICS feeds"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1",
+    "pyyaml>=6.0",
+    "msal>=1.28",
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.1",
+    "icalendar>=5.0",
+    "recurring-ical-events>=2.1",
+    "httpx>=0.27",
+    "rich>=13.7",
+    "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.scripts]
+calendar-aggregator = "calendar_aggregator.__main__:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

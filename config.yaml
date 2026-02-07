@@ -1,0 +1,45 @@
+sync:
+  interval_minutes: 15
+  look_ahead_days: 14
+  look_behind_days: 1
+  minimum_attendees: 2
+  exclude_declined: true
+  exclude_cancelled: true
+
+master_calendar:
+  provider: microsoft_graph
+  name: "Aggregated Meetings"
+  # Configure auth details in config.local.yaml
+
+sources: []
+  # Example sources — uncomment and configure:
+  #
+  # - name: "Company A"
+  #   provider: microsoft_graph
+  #   enabled: true
+  #   tenant_id: "your-tenant-id"
+  #   client_id: "your-client-id"
+  #   auth_mode: delegated
+  #   color: "#FF6B6B"
+  #
+  # - name: "Company B"
+  #   provider: microsoft_graph
+  #   enabled: true
+  #   tenant_id: "tenant-id-b"
+  #   client_id: "client-id-b"
+  #   auth_mode: app_only
+  #   user_email: "mike@companyb.com"
+  #   color: "#4ECDC4"
+  #
+  # - name: "Company C"
+  #   provider: ics_feed
+  #   enabled: true
+  #   ics_url: "https://outlook.office365.com/owa/calendar/.../calendar.ics"
+  #   color: "#45B7D1"
+  #
+  # - name: "Personal Google"
+  #   provider: google_calendar
+  #   enabled: true
+  #   calendar_id: "primary"
+  #   credentials_path: "client_secrets.json"
+  #   color: "#96CEB4"

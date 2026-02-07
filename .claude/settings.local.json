@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version:*)",
+      "Bash(dotnet new:*)",
+      "Bash(where:*)",
+      "Bash(pip:*)",
+      "Bash(C:\\\\Python311\\\\python.exe:*)",
+      "Bash(python -m uv:*)",
+      "Bash(python -m venv:*)",
+      "Bash(.venv/Scripts/pip install:*)",
+      "Bash(.venv/Scripts/python -m pytest:*)",
+      "Bash(.venv/Scripts/python:*)"
+    ]
+  }
+}
